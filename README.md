@@ -1,26 +1,17 @@
 # One Spreadsheet Formula That Saves an Hour
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684)
-[![Python](https://img.shields.io/badge/python-3.x-green)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
+[![make.fun](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684.svg)](https://make.fun/c/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684)
+[![rank](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684/samidyt/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684-makefun/rank.svg)](https://make.fun/c/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684)
+[![reward](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684/samidyt/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684-makefun/reward.svg)](https://make.fun/c/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684)
 
-A make.fun bounty entry: a program that writes one reusable Excel 365
-formula guide — the formula, a tiny example table, a when-to-use line and
-an error checklist — to `entry.txt` in the output directory
-(`MAKEFUN_OUTPUT_DIR`, default `/output`).
+An entry for [One Spreadsheet Formula That Saves an Hour](https://make.fun/bounty/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684) on make.fun.
 
-The formula returns the latest row per ID from an append-only log
-(orders, tickets, CRM notes), replacing manual sorting, deduping and
-deleting of stale rows.
+## What it does
 
-## Run
+`main.py` writes one reusable Excel 365 formula guide (latest row per ID from an append-only log), with a tiny example table, a when-to-use line, and an error checklist, to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set).
+
+## Run it
 
 ```sh
 python3 main.py
-# or, with a custom output directory:
-MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 ```
-
-## Entry
-
-See `main.py` for the full entry text; running it writes `entry.txt`.
